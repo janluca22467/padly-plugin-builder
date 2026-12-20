@@ -1,0 +1,11 @@
+{
+  "id": "de.example.wuerfel",
+  "name": "Würfel",
+  "version": "1.0.0",
+  "minAppVersion": "1.0",
+  "description": "Würfelt eine Zahl und zeigt sie auf der Taste.",
+  "main": "plugin.js",
+  "permissions": [],
+  "actions": [{ "id": "roll", "title": "Würfeln", "symbol": "star.fill" }],
+  "settings": [{ "key": "sides", "type": "number", "title": "Seiten", "default": 6, "min": 2, "max": 100 }]
+}

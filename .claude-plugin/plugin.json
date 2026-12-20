@@ -1,0 +1,8 @@
+{
+  "name": "padly-plugin-builder",
+  "version": "1.0.0",
+  "description": "Builds Padly plugins from a description and hands back the finished .padplug file",
+  "author": { "name": "janluca22467", "url": "https://github.com/janluca22467" },
+  "homepage": "https://github.com/janluca22467/padly-plugin-builder",
+  "keywords": ["padly", "macos", "streamdeck", "plugin", "skill"]
+}

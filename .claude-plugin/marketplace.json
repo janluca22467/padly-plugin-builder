@@ -1,0 +1,12 @@
+{
+  "name": "padly-plugin-builder",
+  "description": "Builds Padly plugins and hands back the finished .padplug file",
+  "owner": { "name": "janluca22467" },
+  "plugins": [
+    {
+      "name": "padly-plugin-builder",
+      "source": "./",
+      "description": "Describe a key, get a signed .padplug file for Padly"
+    }
+  ]
+}
