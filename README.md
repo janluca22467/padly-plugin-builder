@@ -9,9 +9,11 @@
 ![Claude Code Plugin](https://img.shields.io/badge/Claude_Code-Plugin-35383D)
 ![macOS](https://img.shields.io/badge/macOS-14%2B-C4356F)
 
+<img src="docs/bauen.svg" alt="Terminal: Das Bauskript meldet das fertige Paket dist/wuerfel.padplug">
+
 </div>
 
-Ein Plugin für Claude Code, das Plugins für Padly, das Tastenfeld für den Mac im Browser, schreibt, prüft, signiert und packt.
+Ein Plugin für Claude Code, das Plugins für [Padly](https://github.com/janluca22467/padly-releases), das Tastenfeld für den Mac im Browser, schreibt, prüft, signiert und packt. Fertige Beispiele stehen in der [Plugin-Bibliothek](https://github.com/janluca22467/padly-plugins).
 
 ## Installieren
 
@@ -38,8 +40,6 @@ Heraus kommt `dist/<name>.padplug`. In Padly unter „Plugins“ → „Plugin i
 ```bash
 swift skills/padly-plugin/scripts/padplug.swift examples/wuerfel dist/wuerfel.padplug
 ```
-
-<img src="docs/bauen.svg" alt="Terminal: Das Bauskript meldet das fertige Paket dist/wuerfel.padplug">
 
 ## Was geprüft wird
 
