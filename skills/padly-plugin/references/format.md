@@ -50,7 +50,7 @@ padly.register({
 | `description`, `author`, `origin` | nein | werden angezeigt, nicht geprüft |
 | `main` | ja | Pfad der JavaScript-Datei, höchstens 300 KB |
 | `permissions` | ja | `keyboard`, `media`, `apps`, `shell`, `network`, `notifications` |
-| `networkHosts` | bei `network` | höchstens 10 Servernamen |
+| `networkHosts` | bei `network` | höchstens 10 Einträge: Servernamen, `.local`-Namen oder private IPv4-Adressen (nicht `127.0.0.1`) |
 | `actions` | ja | 1 bis 30: `id`, `title`, `symbol` (Symbolname, siehe unten), `icon`, `permissions`, `parameters` |
 | `settings` | nein | Felder der Einstellungen |
 | `files` | ja | `{ "pfad": "sha256" }` für jede Datei außer `manifest.json` |
