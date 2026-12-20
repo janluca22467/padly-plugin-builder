@@ -13,7 +13,7 @@
 
 </div>
 
-Ein Plugin für Claude Code, das Plugins für [Padly](https://github.com/janluca22467/padly-releases), das Tastenfeld für den Mac im Browser, schreibt, prüft, signiert und packt. Fertige Beispiele stehen in der [Plugin-Bibliothek](https://github.com/janluca22467/padly-plugins).
+Ein Plugin für Claude Code, das Plugins für [Padly](https://github.com/janluca22467/Padly), das Tastenfeld für den Mac im Browser, schreibt, prüft, signiert und packt. Fertige Beispiele stehen in der [Plugin-Bibliothek](https://github.com/janluca22467/padly-plugins).
 
 ## Installieren
 
